@@ -1,0 +1,133 @@
+/*
+ * Estilos personalizados para a aplicação TaskFlow.
+ * Complementam e personalizam os estilos do Bootstrap.
+*/
+
+:root {
+    --cor-fundo-escuro: #121212; /* Fundo principal escuro */
+    --cor-fundo-secundario: #1E1E1E; /* Cinza escuro para cartões e modais */
+    --cor-texto-principal: #fafafa; /* Texto claro para contraste */
+    --cor-texto-secundario: hsl(0, 0%, 100%); 
+    --cor-acento-clara: #f1f7f7f6; 
+    --cor-acento-mais-clara: #ebf1f1; 
+    --cor-concluida: #4CAF50; /* Verde para tarefas concluídas */
+    --cor-em-progresso: #FFC107; /* Amarelo para tarefas em andamento */
+    --cor-pendente: #F44336; /* Vermelho para tarefas pendentes */
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--cor-fundo-escuro) !important;
+    color: var(--cor-texto-principal) !important;
+}
+
+.card {
+    background-color: var(--cor-fundo-secundario) !important;
+    border: 1px solid #333333 !important;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+}
+
+.lead, .card-text, .list-group-item .badge {
+    color: var(--cor-texto-secundario) !important;
+}
+
+/* Estilo para o cartão do projeto, com transição suave */
+.project-card {
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+    cursor: pointer;
+}
+
+/* Efeito de elevação ao passar o mouse sobre o cartão */
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.6);
+}
+
+/* Estilo para os itens da lista de tarefas */
+.list-group-item {
+    background-color: var(--cor-fundo-secundario) !important;
+    border: none !important;
+    border-left: 5px solid !important; /* Adiciona uma borda colorida para indicar o status */
+}
+
+/* Cores de status para as tarefas */
+.task-status-completed {
+    border-color: var(--cor-concluida) !important; /* Verde para concluídas */
+}
+
+.task-status-in-progress {
+    border-color: var(--cor-em-progresso) !important; /* Amarelo para em andamento */
+}
+
+.task-status-pending {
+    border-color: var(--cor-pendente) !important; /* Vermelho para pendentes */
+}
+
+.btn-outline-info {
+    color: var(--cor-acento-claro) !important;
+    border-color: var(--cor-acento-claro) !important;
+}
+
+.btn-outline-info:hover {
+    background-color: var(--cor-acento-claro) !important;
+    color: var(--cor-fundo-escuro) !important; /* Texto escuro no hover para alto contraste */
+}
+
+/* Estilos para os botões flutuantes (FAB) */
+.fab-container {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: flex;
+    flex-direction: column-reverse; /* Adiciona os botões de baixo para cima */
+    align-items: flex-end;
+    gap: 15px; /* Espaço entre os botões */
+    z-index: 1050;
+}
+
+.fab-btn {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+.fab-btn:hover {
+    transform: scale(1.1);
+}
+
+.fab-icon {
+    font-size: 30px;
+    color: white;
+    line-height: 1; /* Alinha o texto verticalmente */
+}
+
+.modal-content {
+    background-color: var(--cor-fundo-secundario) !important;
+    color: var(--cor-texto-principal) !important;
+}
+
+.modal-header {
+    border-bottom: 1px solid #333333;
+}
+
+.btn-close {
+    filter: invert(1); /* Inverte a cor do botão de fechar para branco */
+}
+
+.btn-info {
+    background-color: var(--cor-acento-claro) !important;
+    border-color: var(--cor-acento-claro) !important;
+    color: var(--cor-fundo-escuro) !important; /* Texto escuro para alto contraste */
+}
+
+.btn-info:hover {
+    background-color: var(--cor-acento-escuro) !important;
+    border-color: var(--cor-acento-escuro) !important;
+}
