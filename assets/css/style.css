@@ -1,8 +1,3 @@
-/*
- * Estilos personalizados para a aplicação TaskFlow.
- * Complementam e personalizam os estilos do Bootstrap.
-*/
-
 :root {
     --cor-fundo-escuro: #121212; /* Fundo principal escuro */
     --cor-fundo-secundario: #1E1E1E; /* Cinza escuro para cartões e modais */
